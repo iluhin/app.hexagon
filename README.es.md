@@ -62,8 +62,10 @@ gana quien tenga más fichas. Encontrarás más detalles, imágenes y consejos e
 - **Funciona sin internet.** El tablero, el motor y el rival informático están integrados en la aplicación:
   una partida contra la computadora o con otra persona en el mismo dispositivo empieza al instante, incluso en un avión. El juego en línea
   y la puntuación son los mismos que en la web, con un perfil compartido.
-- **Actualizaciones sencillas.** Si la instalaste desde un archivo, el juego te ofrecerá la nueva
-  versión y la abrirá en el navegador. Si la instalaste desde una tienda, la tienda se encarga de actualizarla.
+- **Se actualiza sola.** Desde la versión 1.1, las correcciones y las pantallas nuevas llegan sin
+  reinstalar: en segundo plano, firmadas por el desarrollador, y se aplican cuando no estás jugando.
+  Para las versiones grandes: si la instalaste desde un archivo, el juego te ofrecerá la nueva versión;
+  si la instalaste desde una tienda, la tienda se encarga de actualizarla.
 - **Nada de más.** 0,4 MB, tres permisos (internet, estado de la red
   y vibración), sin anuncios ni rastreadores.
 - **Las invitaciones se abren en el juego.** El enlace de un amigo a una mesa te lleva directamente a ella.

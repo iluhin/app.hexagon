@@ -62,8 +62,10 @@ with the most pieces wins. See the [wiki](../../wiki/Rules) for details, picture
 - **Works offline.** The board, engine, and computer opponent are built into the app:
   a game against the computer or with a friend on one device starts instantly, even on a plane. Online play
   and ratings are the same as on the website, with a shared profile.
-- **Easy updates.** If you installed from a file, the game will offer a new
-  version and open it in your browser. If installed from a store, the store handles updates.
+- **Updates itself.** Since version 1.1, fixes and new screens arrive without
+  reinstalling — in the background, signed by the developer, applied when you are
+  not playing. For major releases: if you installed from a file, the game offers the
+  new version; if installed from a store, the store handles updates.
 - **Nothing extra.** 0.4 MB, three permissions (internet, network state,
   vibration), no ads or trackers.
 - **Invitations open in the game.** A friend's table link takes you straight to the table.
