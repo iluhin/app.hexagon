@@ -18,6 +18,10 @@ y convierte las fichas del rival. Juega contra la computadora, con otra persona 
 
 ---
 
+> **Novedades de la 2.0 — diseño «Impulse».** Nuevo logotipo y animación de inicio, cinco temas,
+> Liquid Glass, tres idiomas, número de sala para jugar con amigos, accesos directos y widgets.
+> [Qué ha cambiado](../../releases/tag/v2.0.0).
+
 ## Las reglas en un minuto
 
 Selecciona una de tus fichas y una casilla vacía cercana:
@@ -47,13 +51,14 @@ gana quien tenga más fichas. Encontrarás más detalles, imágenes y consejos e
   «Гроссмейстер» («Gran maestro»), que calcula varios movimientos por adelantado.
 - 👥 **Dos personas en una misma pantalla** — pasen el teléfono de una a otra.
 - 🌐 **Juego en línea** — una partida rápida con un rival al azar o tu propia mesa: envía
-  un código o enlace a un amigo. Después de la partida, pueden jugar la revancha intercambiando los colores.
+  a un amigo el enlace o un número de sala de seis cifras (los dados generan otro). Después de la partida, pueden jugar la revancha intercambiando los colores.
 - 🏆 **Puntuación como en el ajedrez.** Sube al ganar en línea o contra la computadora.
   [Cómo se calcula](../../wiki/Rating).
 - 💡 **Pistas** — cada casilla muestra cuántas fichas dará el movimiento. Puedes deshacer
   una jugada o pedir consejo a la computadora (esa partida no contará para la puntuación).
-- 🎨 **Temas oscuro y claro**, sonido, vibración y animaciones fluidas: todo se puede
-  desactivar en los ajustes.
+- 🎨 **Cinco temas** — Automático, Ciruela, Oscuro, Lavanda, Claro — y **Liquid Glass**:
+  los botones y pestañas refractan el fondo. Sonido, vibración y animaciones se pueden ajustar.
+- 🌍 **Tres idiomas** — ruso, inglés y chino simplificado.
 - 📐 **Tres tableros**: uno pequeño de 37 casillas para una partida rápida, el clásico de 61
   y uno grande de 91.
 
@@ -66,7 +71,9 @@ gana quien tenga más fichas. Encontrarás más detalles, imágenes y consejos e
   reinstalar: en segundo plano, firmadas por el desarrollador, y se aplican cuando no estás jugando.
   Para las versiones grandes: si la instalaste desde un archivo, el juego te ofrecerá la nueva versión;
   si la instalaste desde una tienda, la tienda se encarga de actualizarla.
-- **Nada de más.** 0,4 MB, tres permisos (internet, estado de la red
+- **Accesos directos y widgets.** Mantén pulsado el icono: Computadora, Dos jugadores,
+  En línea y Clasificación; en la pantalla de inicio, los widgets Inicio rápido y Perfil.
+- **Nada de más.** 1,5 MB, tres permisos (internet, estado de la red
   y vibración), sin anuncios ni rastreadores.
 - **Las invitaciones se abren en el juego.** El enlace de un amigo a una mesa te lleva directamente a ella.
 
@@ -86,8 +93,8 @@ gana quien tenga más fichas. Encontrarás más detalles, imágenes y consejos e
 |---|---|
 | 🌐 **Navegador** | [hexagon.iluh.in](https://hexagon.iluh.in/) — en el teléfono, la tableta o la computadora |
 | 📱 **Como aplicación** | Chrome: menú «⋮» → «Установить приложение» («Instalar aplicación»). iPhone: Safari → «Поделиться» («Compartir») → «На экран „Домой“» («Añadir a pantalla de inicio») |
-| 🤖 **Android** | [**Descargar APK**](https://hexagon.iluh.in/download) — 0,4 MB, Android 7.0+, funciona sin conexión |
-| 🪟 **Windows** | [**Descargar EXE**](https://hexagon.iluh.in/download) — 7 MB, Windows 10 y 11, sin instalación, funciona sin conexión |
+| 🤖 **Android** | [**Descargar APK**](https://hexagon.iluh.in/download) — 1,5 MB, Android 7.0+, funciona sin conexión |
+| 🪟 **Windows** | [**Descargar EXE**](https://hexagon.iluh.in/download) — 8 MB, Windows 10 y 11, sin instalación, funciona sin conexión |
 | 📦 **Archivos** | ambos están en la [última versión](../../releases/latest) |
 
 El perfil se crea con un nombre y una contraseña, sin correo electrónico. También puedes jugar

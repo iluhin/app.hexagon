@@ -18,6 +18,10 @@ and convert your opponent's pieces. Play against the computer, with a friend on 
 
 ---
 
+> **New in 2.0 — the “Impulse” design.** A new logo and launch animation, five themes,
+> Liquid Glass, three languages, room numbers for friend games, shortcuts and widgets.
+> [What changed](../../releases/tag/v2.0.0).
+
 ## Rules in a minute
 
 Select one of your pieces and an empty cell nearby:
@@ -47,13 +51,15 @@ with the most pieces wins. See the [wiki](../../wiki/Rules) for details, picture
   «Гроссмейстер» (“Grandmaster”), which looks several moves ahead.
 - 👥 **Two players on one screen** — pass the phone back and forth.
 - 🌐 **Online play** — a quick game with a random opponent or your own table: send
-  a friend a code or link. After the game, play a rematch with colors swapped.
+  a friend the link or a six-digit room number (roll the dice for a new one).
+  After the game, play a rematch with colors swapped.
 - 🏆 **A chess-style rating.** It rises when you win online or against the computer.
   [How it is calculated](../../wiki/Rating).
 - 💡 **Hints** — each cell shows how many pieces a move will gain. You can undo
   a move or ask the computer for advice (that game will be unrated).
-- 🎨 **Dark and light themes**, sound, vibration, smooth animations — all can be
-  turned off in settings.
+- 🎨 **Five themes** — Auto, Plum, Dark, Lavender, Light — and **Liquid Glass**:
+  buttons and tabs refract the background. Sound, vibration and animations are adjustable.
+- 🌍 **Three languages** — Russian, English and Simplified Chinese.
 - 📐 **Three boards**: a small 37-cell board for a quick game, a classic 61-cell board,
   and a large 91-cell board.
 
@@ -66,7 +72,9 @@ with the most pieces wins. See the [wiki](../../wiki/Rules) for details, picture
   reinstalling — in the background, signed by the developer, applied when you are
   not playing. For major releases: if you installed from a file, the game offers the
   new version; if installed from a store, the store handles updates.
-- **Nothing extra.** 0.4 MB, three permissions (internet, network state,
+- **Shortcuts and widgets.** Long-press the icon for Computer, Two players, Online and
+  Leaderboard; add the Quick start and Profile widgets to your home screen.
+- **Nothing extra.** 1.5 MB, three permissions (internet, network state,
   vibration), no ads or trackers.
 - **Invitations open in the game.** A friend's table link takes you straight to the table.
 
@@ -86,8 +94,8 @@ with the most pieces wins. See the [wiki](../../wiki/Rules) for details, picture
 |---|---|
 | 🌐 **Browser** | [hexagon.iluh.in](https://hexagon.iluh.in/) — on your phone, tablet, or computer |
 | 📱 **As an app** | Chrome: “⋮” menu → «Установить приложение» (“Install app”). iPhone: Safari → «Поделиться» (“Share”) → «На экран „Домой“» (“Add to Home Screen”) |
-| 🤖 **Android** | [**Download APK**](https://hexagon.iluh.in/download) — 0.4 MB, Android 7.0+, works offline |
-| 🪟 **Windows** | [**Download EXE**](https://hexagon.iluh.in/download) — 7 MB, Windows 10 and 11, no installation, works offline |
+| 🤖 **Android** | [**Download APK**](https://hexagon.iluh.in/download) — 1.5 MB, Android 7.0+, works offline |
+| 🪟 **Windows** | [**Download EXE**](https://hexagon.iluh.in/download) — 8 MB, Windows 10 and 11, no installation, works offline |
 | 📦 **Files** | both are in the [latest release](../../releases/latest) |
 
 Create a profile with a name and password; no email is needed. You can also play
